@@ -8,5 +8,6 @@ Old Links:
 
 ## Format Info
 ### [PC Format](https://github.com/sithlord48/blackchocobo/wiki/PC-Formats)
+### [PSX Format](https://github.com/sithlord48/blackchocobo/wiki/PSX-Formats)
 
 
