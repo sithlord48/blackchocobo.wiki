@@ -25,16 +25,11 @@ Depending on the version you have installed the path of the files will be differ
 ### Steam / GOG (2026)
 `
 <AppData>\Local/FINAL FANTASY VII Steam Edition\<Numeric_ID>\
-
-Numeric_ID for GOG 76561197960265729
-Numeric_ID for Steam 76561198098438726
-These maybe unique per install or user ? 
 `
-
 
 ### Steam (2026 / Proton)
 `
-<steamlibaryPath>/steamapps/compatdata/3837340/pfx/drive_c/users/steamuser/AppData/Local/FINAL FANTASY VII Steam Edition/<Numeric String>/
+<steamlibaryPath>/steamapps/compatdata/3837340/pfx/drive_c/users/steamuser/AppData/Local/FINAL FANTASY VII Steam Edition/<Numeric_ID>/
 `
 
 ### Android 
