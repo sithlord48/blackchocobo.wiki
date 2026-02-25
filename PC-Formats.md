@@ -20,16 +20,16 @@ Depending on the version you have installed the path of the files will be differ
 
 ### Steam (2013, Proton)
 `
-<userHome>/.steam/steam/steamapps/compatdata/39140/pfx/drive_c/users/steamuser/My Documents/Square Enix/FINAL FANTASY VII Steam/user_<ID>
+<steamlibaryPath>/steamapps/compatdata/39140/pfx/drive_c/users/steamuser/My Documents/Square Enix/FINAL FANTASY VII Steam/user_<ID>
 `
 ### Steam (2026)
 `
-<AppData>\/Local/FINAL FANTASY VII Steam Edition/<Numeric_String>/
+<AppData>\Local/FINAL FANTASY VII Steam Edition\<Numeric_String>\
 `
 
 ### Steam (2026, Proton)
 `
-<userHome>/.steam/steam/steamapps/compatdata/3837340/pfx/drive_c/users/steamuser/AppData/Local/FINAL FANTASY VII Steam Edition/<Numeric String>/
+<steamlibaryPath>/steamapps/compatdata/3837340/pfx/drive_c/users/steamuser/AppData/Local/FINAL FANTASY VII Steam Edition/<Numeric String>/
 `
 
 ### Android 
