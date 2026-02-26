@@ -3,12 +3,12 @@ This format was first used for the 1997 PC release, the format is also used for 
 
 ## PC Save Locations
 Depending on the version you have installed the path of the files will be different
-### Pc(1997)
+### Pc (1997)
 `
 <installDir>\saves\
 `
 
-### Pc(2012) 
+### Pc (2012) 
 `
 <userDir>\Square Enix\Final Fantasy VII\user_<ID>\
 `
@@ -27,7 +27,7 @@ Depending on the version you have installed the path of the files will be differ
 <AppData>\Local/FINAL FANTASY VII Steam Edition\76561197983958726\
 `
 
-### Steam (2026 / Proton)
+### Steam (2026, Proton)
 `
 <steamlibaryPath>/steamapps/compatdata/3837340/pfx/drive_c/users/steamuser/AppData/Local/FINAL FANTASY VII Steam Edition/76561197983958726/
 `
